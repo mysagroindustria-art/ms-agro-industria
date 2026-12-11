@@ -6,16 +6,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta
     name="description"
-    content="MyS agroindustria: venta mayorista de fleje manual, fleje semiautomático, hilo cebollero, hilo papero, hilo para rotoenfardadora, cintas, film stretch e insumos para agro, embalaje e industria."
+    content="MyS agroindustria: fleje manual, fleje semiautomático, hilo cebollero, hilo papero, hilo para rotoenfardadora, cintas, film stretch e insumos para agro, embalaje e industria."
   >
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#ffffff">
-  <title>MyS agroindustria | Insumos Plásticos para el Agro, Embalaje e Industria</title>
+  <meta name="theme-color" content="#0b5b2c">
+  <title>MyS agroindustria | Flejes, Hilos, Cintas y Embalaje</title>
 
   <!-- REDES SOCIALES -->
-  <meta property="og:title" content="MyS agroindustria | Insumos Plásticos para el Agro, Embalaje e Industria">
+  <meta property="og:title" content="MyS agroindustria | Flejes, Hilos, Cintas y Embalaje">
   <meta property="og:site_name" content="MyS agroindustria">
-  <meta property="og:description" content="Venta mayorista directa, stock permanente para entrega inmediata y envíos a AMBA y a todo el país.">
+  <meta property="og:description" content="Venta mayorista directa, stock permanente y envíos a AMBA y a todo el país. Flejes, hilos, cintas, film stretch e insumos para agro, embalaje e industria.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_AR">
   <meta name="application-name" content="MyS agroindustria">
@@ -27,7 +27,7 @@
     "@type": "Organization",
     "name": "MyS agroindustria",
     "url": "https://www.mysagroindustria.com.ar",
-    "description": "Venta mayorista directa de insumos plásticos para el agro, embalaje e industria.",
+    "description": "Venta mayorista de insumos plásticos para el agro, embalaje e industria.",
     "telephone": "+54 9 11 6646-8829",
     "email": "ventas@mysagroindustria.com.ar",
     "areaServed": {
@@ -49,16 +49,6 @@
   </script>
 
   <style>
-    :root {
-      --verde: #0b5b2c;
-      --verde-hover: #147a3e;
-      --verde-suave: #eaf5ee;
-      --texto: #1a241e;
-      --gris-texto: #525d56;
-      --borde: #e3e8e4;
-      --fondo: #f7f9f7;
-    }
-
     * {
       box-sizing: border-box;
       margin: 0;
@@ -70,455 +60,377 @@
     }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-      background: #ffffff;
-      color: var(--texto);
-      line-height: 1.45;
-      padding-bottom: 84px;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f6f4;
+      color: #1f2923;
+      line-height: 1.5;
+      padding-bottom: 90px;
     }
 
     .container {
-      width: 94%;
-      max-width: 1180px;
+      width: 92%;
+      max-width: 1140px;
       margin: auto;
     }
 
     /* =========================
-       ENCABEZADO BLANCO LIMPIO
+       ENCABEZADO
     ========================= */
     header {
-      background: #ffffff;
-      border-bottom: 1px solid var(--borde);
+      background: #0b5b2c;
+      color: white;
       position: sticky;
       top: 0;
       z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
     }
 
     .nav {
-      min-height: 64px;
+      min-height: 70px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-    }
-
-    .nav-left {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .menu-toggle {
-      background: transparent;
-      border: none;
-      color: var(--texto);
-      font-size: 24px;
-      cursor: pointer;
-      display: none;
-      padding: 4px 6px;
+      gap: 20px;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 9px;
+      color: white;
       text-decoration: none;
-      color: var(--texto);
-      font-weight: 800;
+      font-weight: bold;
       font-size: 18px;
-      line-height: 1.1;
     }
 
     .brand img {
-      width: 38px;
-      height: 38px;
+      width: 50px;
+      height: 50px;
       object-fit: contain;
+      margin-right: 10px;
+      background: white;
       border-radius: 50%;
+      padding: 2px;
+    }
+
+    .brand-text small {
+      display: block;
+      font-weight: normal;
+      font-size: 12px;
+      color: #d5eecf;
+      line-height: 1.1;
     }
 
     nav {
       display: flex;
-      gap: 22px;
+      gap: 20px;
+      flex-wrap: wrap;
     }
 
     nav a {
+      color: white;
       text-decoration: none;
-      color: var(--texto);
-      font-weight: 600;
-      font-size: 14px;
+      font-weight: bold;
+      transition: 0.3s;
     }
 
     nav a:hover {
-      color: var(--verde);
+      color: #d5eecf;
     }
 
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .nav-cta {
-      background: var(--verde-suave);
-      color: var(--verde);
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 12.5px;
-      padding: 7px 11px;
-      border-radius: 8px;
-      white-space: nowrap;
-    }
-
-    .nav-wsp-icon {
-      width: 34px;
-      height: 34px;
-      border-radius: 8px;
-      border: 1px solid var(--borde);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      text-decoration: none;
-    }
-
-    .nav-wsp-icon img {
-      width: 18px;
-      height: 18px;
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: none;
+      color: white;
+      font-size: 30px;
+      cursor: pointer;
     }
 
     /* =========================
-       BANNER ANCHO CON FOTO
+       PORTADA
     ========================= */
-    .hero-banner {
-      position: relative;
-      width: 100%;
-      min-height: 245px;
-      background: #102b1b;
-      display: flex;
+    .hero {
+      padding: 36px 0 18px;
+    }
+
+    .hero-card {
+      background: linear-gradient(145deg, #0b5b2c, #198044);
+      color: white;
+      border-radius: 18px;
+      padding: 36px 28px;
+      box-shadow: 0 10px 28px rgba(11, 91, 44, 0.18);
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 28px;
       align-items: center;
-      justify-content: flex-start;
-      overflow: hidden;
     }
 
-    .hero-banner img.hero-bg {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      opacity: 0.42;
-    }
-
-    .hero-overlay {
-      position: relative;
-      z-index: 2;
-      padding: 28px 0;
-      max-width: 680px;
-      color: #ffffff;
-    }
-
-    .hero-breadcrumb {
-      font-size: 11.5px;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      color: #d5eecf;
-      margin-bottom: 8px;
-      font-weight: 700;
-    }
-
-    .hero-overlay h1 {
-      font-size: 27px;
-      font-weight: 800;
+    .hero h1 {
+      font-size: 36px;
       line-height: 1.18;
-      margin-bottom: 8px;
+      margin-bottom: 12px;
     }
 
-    .hero-overlay p {
-      font-size: 13.5px;
-      color: #eef6f0;
-      margin-bottom: 16px;
+    .hero p {
+      font-size: 17px;
+      color: #f1f8f2;
+      margin-bottom: 22px;
     }
 
     .hero-buttons {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .btn-white {
-      background: #ffffff;
-      color: var(--verde);
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 13.5px;
-      padding: 10px 16px;
-      border-radius: 8px;
-      display: inline-block;
-    }
-
-    .btn-outline-white {
-      background: rgba(255, 255, 255, 0.14);
-      color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.6);
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 13.5px;
-      padding: 10px 16px;
-      border-radius: 8px;
-      display: inline-block;
-    }
-
-    /* =========================
-       CONDICIONES Y LOGÍSTICA
-    ========================= */
-    .condiciones-strip {
-      background: #ffffff;
-      border-bottom: 1px solid var(--borde);
-      padding: 14px 0;
-    }
-
-    .condiciones-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
       gap: 12px;
-      font-size: 13px;
     }
 
-    .cond-item {
-      background: var(--fondo);
-      border: 1px solid var(--borde);
-      border-radius: 10px;
-      padding: 10px 12px;
-    }
-
-    .cond-item strong {
-      display: block;
-      color: var(--texto);
-      font-size: 13px;
-      margin-bottom: 2px;
-    }
-
-    .cond-item span {
-      color: var(--gris-texto);
-      font-size: 12px;
-    }
-
-    /* =========================
-       BARRA DE FILTROS Y BUSCADOR
-    ========================= */
-    .toolbar {
-      border-bottom: 1px solid var(--borde);
-      background: #ffffff;
-      position: sticky;
-      top: 64px;
-      z-index: 900;
-    }
-
-    .toolbar-inner {
-      display: flex;
-      flex-wrap: wrap;
+    .btn-primary {
+      display: inline-flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 10px 0;
+      justify-content: center;
+      background: white;
+      color: #0b5b2c;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 15px;
     }
 
-    .filter-tabs {
-      display: flex;
-      gap: 6px;
-      overflow-x: auto;
-      padding-bottom: 2px;
+    .btn-primary:hover {
+      background: #e8f5e9;
     }
 
-    .filter-btn {
-      background: var(--fondo);
-      border: 1px solid var(--borde);
-      color: var(--texto);
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 12.5px;
-      font-weight: 600;
-      cursor: pointer;
-      white-space: nowrap;
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.14);
+      color: white;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 15px;
     }
 
-    .filter-btn.active {
-      background: var(--verde);
-      color: #ffffff;
-      border-color: var(--verde);
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.24);
     }
 
-    .search-input {
-      border: 1px solid var(--borde);
-      border-radius: 999px;
-      padding: 7px 14px;
-      font-size: 13px;
-      min-width: 210px;
-      outline: none;
+    .hero-image {
+      text-align: center;
     }
 
-    .search-input:focus {
-      border-color: var(--verde);
+    .hero-image img {
+      max-width: 210px;
+      width: 100%;
+      background: white;
+      border-radius: 16px;
+      padding: 12px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.2);
     }
 
     /* =========================
-       CATÁLOGO (2 COLS EN CELULAR)
+       CAJA LOGÍSTICA Y CONDICIONES
     ========================= */
-    .catalogo-section {
-      padding: 20px 0 42px;
-      background: #ffffff;
+    .condiciones-box {
+      background: white;
+      border: 1px solid #dce3de;
+      border-radius: 14px;
+      padding: 18px 22px;
+      margin-top: 16px;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
     }
 
-    .section-heading {
-      font-size: 20px;
-      font-weight: 800;
-      color: var(--texto);
-      margin-bottom: 14px;
+    .condiciones-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      font-size: 15px;
     }
 
+    /* =========================
+       SECCIONES
+    ========================= */
+    section {
+      padding: 42px 0;
+    }
+
+    .section-title {
+      color: #0b5b2c;
+      font-size: 28px;
+      margin-bottom: 24px;
+    }
+
+    /* =========================
+       PRODUCTOS
+    ========================= */
     .products-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
     }
 
     .product-card {
-      background: #ffffff;
-      border: 1px solid var(--borde);
-      border-radius: 12px;
-      overflow: hidden;
+      background: white;
+      border: 1px solid #dce3de;
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
       display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: box-shadow 0.2s;
+      gap: 16px;
+      align-items: flex-start;
+      transition: transform 0.2s, box-shadow 0.2s;
     }
 
     .product-card:hover {
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+      transform: translateY(-3px);
+      box-shadow: 0 7px 18px rgba(0, 0, 0, 0.09);
     }
 
-    .product-card.hidden {
-      display: none;
-    }
-
-    .product-img-wrap {
-      width: 100%;
-      aspect-ratio: 1 / 1;
-      background: #ffffff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 10px;
-      border-bottom: 1px solid #f0f3f1;
-    }
-
-    .product-img-wrap img {
-      width: 100%;
-      height: 100%;
+    .product-card img {
+      width: 110px;
+      height: 110px;
       object-fit: contain;
+      border-radius: 10px;
+      background: #f9fbf9;
+      border: 1px solid #e6ece7;
+      padding: 6px;
+      flex-shrink: 0;
     }
 
-    .product-body {
-      padding: 12px;
-      display: flex;
-      flex-direction: column;
+    .product-card-content {
       flex: 1;
-      justify-content: space-between;
+      text-align: left;
     }
 
-    .product-cat {
-      font-size: 10.5px;
-      text-transform: uppercase;
-      color: var(--verde);
-      font-weight: 700;
-      margin-bottom: 2px;
+    .product-card h3 {
+      color: #0b5b2c;
+      margin-bottom: 8px;
+      font-size: 18px;
     }
 
-    .product-title {
-      font-size: 14.5px;
-      font-weight: 700;
-      color: var(--texto);
-      margin-bottom: 5px;
-      line-height: 1.25;
+    .product-specs {
+      list-style: disc;
+      padding-left: 16px;
+      color: #4b5563;
+      font-size: 13.5px;
+      margin-bottom: 12px;
     }
 
-    .product-spec {
-      font-size: 12px;
-      color: var(--gris-texto);
-      margin-bottom: 10px;
-      line-height: 1.35;
+    .product-specs li {
+      margin-bottom: 3px;
     }
 
-    .btn-cotizar {
-      display: block;
-      width: 100%;
-      text-align: center;
-      background: var(--verde);
-      color: #ffffff;
-      padding: 8px 10px;
-      border-radius: 8px;
-      font-size: 12.5px;
-      font-weight: 700;
+    .stock {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      background: #e8f5e9;
+      color: #0b5b2c;
+      border: 1px solid #a5d6a7;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: bold;
       text-decoration: none;
     }
 
-    .btn-cotizar:hover {
-      background: var(--verde-hover);
+    .stock:hover {
+      background: #d5ecd8;
     }
 
     /* =========================
-       CONTACTO Y PIE
+       CONTACTO
     ========================= */
     .contacto {
-      background: var(--fondo);
-      border-top: 1px solid var(--borde);
-      padding: 36px 0;
+      background: white;
+      border-top: 1px solid #dce3de;
       text-align: center;
     }
 
-    .contacto h2 {
-      font-size: 21px;
-      color: var(--verde);
-      margin-bottom: 8px;
+    .contact-box {
+      max-width: 700px;
+      margin: auto;
     }
 
-    .contacto p {
-      font-size: 14px;
-      color: var(--gris-texto);
-      margin-bottom: 6px;
+    .contact-box p {
+      font-size: 17px;
+      margin: 10px 0;
     }
 
     .contact-btn {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      margin-top: 12px;
-      padding: 11px 22px;
-      background: var(--verde);
-      color: #ffffff;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 18px;
+      padding: 13px 26px;
+      background: #0b5b2c;
+      color: white;
       text-decoration: none;
       border-radius: 8px;
-      font-weight: 700;
-      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .contact-btn:hover {
+      background: #198044;
+    }
+
+    .contact-btn img {
+      width: 24px;
+      height: 24px;
     }
 
     .social-links {
       display: flex;
       justify-content: center;
-      gap: 24px;
-      margin-top: 16px;
+      gap: 28px;
+      margin-top: 22px;
     }
 
     .social-links img {
-      width: 24px;
-      height: 24px;
+      width: 30px;
+      height: 30px;
     }
 
+    /* =========================
+       BOTÓN FLOTANTE WHATSAPP
+    ========================= */
+    .wsp-flotante {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      background-color: #25d366;
+      color: white;
+      text-decoration: none;
+      padding: 11px 16px;
+      border-radius: 999px;
+      font-weight: bold;
+      font-size: 14px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+      z-index: 1100;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .wsp-flotante:hover {
+      background-color: #1ebe5d;
+    }
+
+    /* =========================
+       PIE
+    ========================= */
     footer {
       background: #083d20;
-      color: #ffffff;
+      color: white;
       text-align: center;
-      padding: 20px 12px;
-      font-size: 13px;
+      padding: 25px 0;
+      font-size: 14px;
     }
 
     footer p {
@@ -526,85 +438,64 @@
     }
 
     /* =========================
-       BOTÓN FLOTANTE WHATSAPP REDONDO
-    ========================= */
-    .wsp-float {
-      position: fixed;
-      right: 16px;
-      bottom: 16px;
-      width: 54px;
-      height: 54px;
-      background: #25d366;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
-      z-index: 1200;
-    }
-
-    .wsp-float img {
-      width: 28px;
-      height: 28px;
-    }
-
-    /* =========================
        CELULAR
     ========================= */
     @media (max-width: 768px) {
+      .nav {
+        min-height: 62px;
+        flex-wrap: wrap;
+      }
+
+      .brand img {
+        width: 44px;
+        height: 44px;
+      }
+
       .menu-toggle {
         display: block;
       }
 
       nav {
         display: none;
-        position: absolute;
-        top: 64px;
-        left: 0;
-        right: 0;
-        background: #ffffff;
-        border-bottom: 1px solid var(--borde);
+        width: 100%;
         flex-direction: column;
-        padding: 14px 20px;
-        gap: 14px;
+        align-items: center;
+        gap: 12px;
+        padding: 14px 0;
       }
 
       nav.menu-open {
         display: flex;
       }
 
-      .hero-banner {
-        min-height: 215px;
+      .hero {
+        padding: 20px 0 10px;
       }
 
-      .hero-overlay h1 {
-        font-size: 21px;
-      }
-
-      .condiciones-grid {
+      .hero-card {
         grid-template-columns: 1fr;
-        gap: 8px;
+        padding: 24px 18px;
+        text-align: left;
       }
 
-      .search-input {
-        width: 100%;
+      .hero h1 {
+        font-size: 26px;
       }
 
-      .products-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 10px;
+      .hero p {
+        font-size: 15px;
       }
 
-      .product-body {
-        padding: 10px;
+      .hero-image {
+        display: none;
       }
 
-      .product-title {
-        font-size: 13.5px;
+      .section-title {
+        font-size: 23px;
       }
 
-      .product-spec {
-        font-size: 11.5px;
+      section {
+        padding: 30px 0;
       }
     }
   </style>
@@ -612,175 +503,236 @@
 
 <body>
 
-  <!-- ENCABEZADO BLANCO -->
+  <!-- =========================
+       ENCABEZADO
+  ========================= -->
   <header>
     <div class="container nav">
-      <div class="nav-left">
-        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" type="button">☰</button>
-        <a href="#inicio" class="brand">
-          <img src="logo-ms.jpg" alt="MyS agroindustria">
-          <span>MyS agroindustria</span>
-        </a>
-      </div>
+      <a href="#inicio" class="brand">
+        <img src="logo-ms.jpg" alt="MyS agroindustria">
+        <span class="brand-text">
+          MyS
+          <small>agroindustria</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" type="button">
+        ☰
+      </button>
 
       <nav aria-label="Navegación principal">
         <a href="#inicio">Inicio</a>
-        <a href="#catalogo">Productos</a>
+        <a href="#productos">Productos</a>
         <a href="#contacto">Contacto</a>
       </nav>
-
-      <div class="nav-actions">
-        <a
-          href="https://wa.me/5491166468829?text=Hola%20MyS%20agroindustria%2C%20quiero%20pedir%20cotizaci%C3%B3n%20mayorista."
-          target="_blank"
-          rel="noopener"
-          class="nav-cta"
-        >
-          Cotizar
-        </a>
-        <a
-          href="https://wa.me/5491166468829"
-          target="_blank"
-          rel="noopener"
-          class="nav-wsp-icon"
-          aria-label="WhatsApp"
-        >
-          <img src="https://cdn.simpleicons.org/whatsapp/0b5b2c" alt="WhatsApp">
-        </a>
-      </div>
     </div>
   </header>
 
+  <!-- =========================
+       CONTENIDO PRINCIPAL
+  ========================= -->
   <main>
 
-    <!-- BANNER CON FOTO DE STOCK/DEPÓSITO -->
-    <section id="inicio" class="hero-banner">
-      <img src="IMG_20261211_123704_342~3.jpg" alt="Stock mayorista MyS agroindustria" class="hero-bg">
-      <div class="container hero-overlay">
-        <div class="hero-breadcrumb">Inicio • Agro • Embalaje e Industria</div>
-        <h1>Insumos Plásticos para el Agro, Embalaje e Industria</h1>
-        <p>Venta mayorista directa • Stock permanente para entrega inmediata • Envíos a AMBA y a todo el país</p>
-        <div class="hero-buttons">
-          <a href="#catalogo" class="btn-white">Ver Catálogo</a>
-          <a
-            href="https://wa.me/5491166468829?text=Hola%20MyS%20agroindustria%2C%20quiero%20hacer%20una%20consulta%20mayorista."
-            target="_blank"
-            rel="noopener"
-            class="btn-outline-white"
-          >
-            Consulta Directa
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONDICIONES DE COMPRA, ENVÍOS Y FACTURACIÓN -->
-    <section class="condiciones-strip" aria-label="Condiciones comerciales">
-      <div class="container condiciones-grid">
-        <div class="cond-item">
-          <strong>📦 Compra Mínima</strong>
-          <span>Por bulto o pack cerrado</span>
-        </div>
-        <div class="cond-item">
-          <strong>🚚 Envíos</strong>
-          <span>Entregas en AMBA y despachos al interior por expreso</span>
-        </div>
-        <div class="cond-item">
-          <strong>🧾 Facturación</strong>
-          <span>Emitimos Factura C • Atención directa</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- FILTROS Y BUSCADOR -->
-    <div class="toolbar">
-      <div class="container toolbar-inner">
-        <div class="filter-tabs" role="tablist">
-          <button class="filter-btn active" data-filter="todos" type="button">Todos (14)</button>
-          <button class="filter-btn" data-filter="agro" type="button">Agro</button>
-          <button class="filter-btn" data-filter="embalaje" type="button">Embalaje</button>
-          <button class="filter-btn" data-filter="maquinas" type="button">Máquinas y Herramientas</button>
-        </div>
-        <input
-          type="search"
-          id="buscador"
-          class="search-input"
-          placeholder="Buscar producto..."
-          aria-label="Buscar producto"
-        >
-      </div>
-    </div>
-
-    <!-- GRILLA DE PRODUCTOS -->
-    <section id="catalogo" class="catalogo-section">
+    <!-- =========================
+         INICIO + LOGÍSTICA
+    ========================= -->
+    <section id="inicio" class="hero">
       <div class="container">
-        <h2 class="section-heading">Nuestros Productos Mayoristas</h2>
-
-        <div class="products-grid" id="grid-productos">
-
-          <!-- 1. FLEJE MANUAL -->
-          <article class="product-card" data-cat="embalaje">
-            <div class="product-img-wrap">
-              <img src="fleje-manual.jpg" alt="Fleje manual" loading="lazy">
+        <div class="hero-card">
+          <div>
+            <h1>MyS agroindustria<br>Insumos Plásticos para el Agro, Embalaje e Industria</h1>
+            <p>
+              Venta mayorista directa • Stock permanente para entrega inmediata • Envíos a AMBA y a todo el país
+            </p>
+            <div class="hero-buttons">
+              <a href="#productos" class="btn-primary">Ver Catálogo Mayorista</a>
+              <a
+                href="https://wa.me/5491166468829?text=Hola%20MyS%20agroindustria%2C%20quisiera%20hacer%20una%20consulta%20mayorista."
+                target="_blank"
+                rel="noopener"
+                class="btn-secondary"
+              >
+                Consulta Directa
+              </a>
             </div>
-            <div class="product-body">
-              <div>
-                <div class="product-cat">Embalaje</div>
-                <h3 class="product-title">Fleje manual</h3>
-                <p class="product-spec">13 / 16 / 19 mm • Bobina 12 kg aprox. • Negro</p>
-              </div>
-              <a class="btn-cotizar" href="https://wa.me/5491166468829?text=Hola%2C%20quiero%20cotizar%20Fleje%20manual%20por%20cantidad." target="_blank" rel="noopener">Cotizar</a>
+          </div>
+
+          <div class="hero-image">
+            <img src="logo-ms.jpg" alt="MyS agroindustria - insumos para agro, embalaje e industria">
+          </div>
+        </div>
+
+        <div class="condiciones-box" aria-label="Condiciones comerciales y logística">
+          <ul class="condiciones-list">
+            <li>📦 <strong>Compra Mínima:</strong> Por bulto o pack cerrado</li>
+            <li>🚚 <strong>Envíos:</strong> Entregas en AMBA y despachos al interior por expreso</li>
+            <li>🧾 <strong>Facturación:</strong> Emitimos Factura C • Atención directa</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         PRODUCTOS
+    ========================= -->
+    <section id="productos" class="productos">
+      <div class="container">
+        <h2 class="section-title">Nuestros Productos Mayoristas</h2>
+
+        <div class="products-grid">
+
+          <!-- FLEJE MANUAL -->
+          <article class="product-card">
+            <img src="fleje-manual.jpg" alt="Fleje manual negro de polipropileno para embalaje" loading="lazy">
+            <div class="product-card-content">
+              <h3>Fleje manual</h3>
+              <ul class="product-specs">
+                <li>Material: Polipropileno negro de alta resistencia</li>
+                <li>Medidas: 13 mm / 16 mm / 19 mm</li>
+                <li>Presentación: Bobina de 12 kg aprox. | Venta por unidad o pallet</li>
+              </ul>
+              <a
+                class="stock"
+                href="https://wa.me/5491166468829?text=Hola%2C%20quiero%20cotizar%20Fleje%20manual%20por%20cantidad."
+                target="_blank"
+                rel="noopener"
+              >
+                Cotizar por Cantidad
+              </a>
             </div>
           </article>
 
-          <!-- 2. FLEJE SEMIAUTOMÁTICO -->
-          <article class="product-card" data-cat="embalaje">
-            <div class="product-img-wrap">
-              <img src="fleje semiautomático blanco.jpg" alt="Fleje semiautomático" loading="lazy">
-            </div>
-            <div class="product-body">
-              <div>
-                <div class="product-cat">Embalaje</div>
-                <h3 class="product-title">Fleje semiautomático</h3>
-                <p class="product-spec">Para máquinas flejadoras • Bobina 12 kg aprox.</p>
-              </div>
-              <a class="btn-cotizar" href="https://wa.me/5491166468829?text=Hola%2C%20quiero%20cotizar%20Fleje%20semiautom%C3%A1tico." target="_blank" rel="noopener">Cotizar</a>
-            </div>
-          </article>
-
-          <!-- 3. HILO CEBOLLERO Y PAPERO -->
-          <article class="product-card" data-cat="agro">
-            <div class="product-img-wrap">
-              <img src="hilo-cebollero-papero-2026.jpg" alt="Hilo cebollero y papero" loading="lazy">
-            </div>
-            <div class="product-body">
-              <div>
-                <div class="product-cat">Agro</div>
-                <h3 class="product-title">Hilo cebollero y papero</h3>
-                <p class="product-spec">Bobinas 400 g aprox. • Pack cerrado x 24</p>
-              </div>
-              <a class="btn-cotizar" href="https://wa.me/5491166468829?text=Hola%2C%20quiero%20cotizar%20Hilo%20cebollero%20y%20papero." target="_blank" rel="noopener">Cotizar</a>
+          <!-- FLEJE SEMIAUTOMÁTICO -->
+          <article class="product-card">
+            <img src="fleje semiautomático blanco.jpg" alt="Fleje semiautomático blanco de polipropileno para embalaje" loading="lazy">
+            <div class="product-card-content">
+              <h3>Fleje semiautomático</h3>
+              <ul class="product-specs">
+                <li>Material: Polipropileno para máquinas flejadoras semiautomáticas</li>
+                <li>Uso: Cajas, bultos y líneas de embalaje</li>
+                <li>Presentación: Bobina de 12 kg aprox. | Venta por bulto o pallet</li>
+              </ul>
+              <a
+                class="stock"
+                href="https://wa.me/5491166468829?text=Hola%2C%20quiero%20cotizar%20Fleje%20semiautom%C3%A1tico%20por%20cantidad."
+                target="_blank"
+                rel="noopener"
+              >
+                Cotizar por Cantidad
+              </a>
             </div>
           </article>
 
-          <!-- 4. CINTA TUTORA -->
-          <article class="product-card" data-cat="agro">
-            <div class="product-img-wrap">
-              <img src="cinta tutora negra.jpg" alt="Cinta tutora agrícola" loading="lazy">
-            </div>
-            <div class="product-body">
-              <div>
-                <div class="product-cat">Agro</div>
-                <h3 class="product-title">Cinta tutora agrícola</h3>
-                <p class="product-spec">Protección UV • Tomate, pimiento y cultivos</p>
-              </div>
-              <a class="btn-cotizar" href="https://wa.me/5491166468829?text=Hola%2C%20quiero%20cotizar%20Cinta%20tutora%20agr%C3%ADcola." target="_blank" rel="noopener">Cotizar</a>
+          <!-- CINTA DE ATAR -->
+          <article class="product-card">
+            <img src="cinta de atar recuperada.jpg" alt="Cinta de atar para aplicaciones agroindustriales" loading="lazy">
+            <div class="product-card-content">
+              <h3>Cinta de atar</h3>
+              <ul class="product-specs">
+                <li>Material: Polietileno recuperado de alta resistencia</li>
+                <li>Uso: Atado y aplicaciones agroindustriales</li>
+                <li>Presentación: Bobina / pack cerrado</li>
+              </ul>
+              <a
+                class="stock"
+                href="https://wa.me/5491166468829?text=Hola%2C%20quiero%20cotizar%20Cinta%20de%20atar%20por%20cantidad."
+                target="_blank"
+                rel="noopener"
+              >
+                Cotizar por Cantidad
+              </a>
             </div>
           </article>
 
-          <!-- 5. HILO ROTOENFARDADORA -->
-          <article class="product-card" data-cat="agro">
-            <div class="product-img-wrap">
-              <img src="hilo-rotoenfardadora.jpg" alt="Hilo para rotoenfardadora" loading="lazy">
+          <!-- CINTA TUTORA -->
+          <article class="product-card">
+            <img src="cinta tutora negra.jpg" alt="Cinta tutora negra para tomate, pimiento, viñedos y cultivos" loading="lazy">
+            <div class="product-card-content">
+              <h3>Cinta tutora agrícola</h3>
+              <ul class="product-specs">
+                <li>Polietileno con protección UV para intemperie</li>
+                <li>Ideal para tomate, pimiento, viñedos y cultivos</li>
+                <li>Presentación: Bobina 2,5 kg aprox. | Pack de 4 bobinas</li>
+              </ul>
+              <a
+                class="stock"
+                href="https://wa.me/5491166468829?text=Hola%2C%20quiero%20cotizar%20Cinta%20tutora%20agr%C3%ADcola%20por%20cantidad."
+                target="_blank"
+                rel="noopener"
+              >
+                Cotizar por Cantidad
+              </a>
             </div>
-            <div class="product-bod
+          </article>
+
+          <!-- HILO ROTOENFARDADORA -->
+          <article class="product-card">
+            <img src="hilo-rotoenfardadora.jpg" alt="Hilo para rotoenfardadora y enfardado agrícola" loading="lazy">
+            <div class="product-card-content">
+              <h3>Hilo para rotoenfardadora</h3>
+              <ul class="product-specs">
+                <li>Material: Polipropileno de alta tenacidad</li>
+                <li>Uso: Atado de fardos y enfardado agrícola</li>
+                <li>Presentación: Bobina / bulto mayorista</li>
+              </ul>
+              <a
+                class="stock"
+                href="https://wa.me/5491166468829?text=Hola%2C%20quiero%20cotizar%20Hilo%20para%20rotoenfardadora%20por%20cantidad."
+                target="_blank"
+                rel="noopener"
+              >
+                Cotizar por Cantidad
+              </a>
+            </div>
+          </article>
+
+          <!-- CINTA VERDINA -->
+          <article class="product-card">
+            <img src="cinta-verdina.jpg" alt="Cinta verdina para aplicaciones agroindustriales y de atado" loading="lazy">
+            <div class="product-card-content">
+              <h3>Cinta verdina</h3>
+              <ul class="product-specs">
+                <li>Material: Plástico resistente para atado agrícola</li>
+                <li>Uso: Cosecha, empaque y aplicaciones agroindustriales</li>
+                <li>Presentación: Bobina / pack cerrado</li>
+              </ul>
+              <a
+                class="stock"
+                href="https://wa.me/5491166468829?text=Hola%2C%20quiero%20cotizar%20Cinta%20verdina%20por%20cantidad."
+                target="_blank"
+                rel="noopener"
+              >
+                Cotizar por Cantidad
+              </a>
+            </div>
+          </article>
+
+          <!-- HILO CEBOLLERO Y PAPERO -->
+          <article class="product-card">
+            <img src="hilo-cebollero-papero-2026.jpg" alt="Hilo cebollero y papero para atado de cebolla y hortalizas" loading="lazy">
+            <div class="product-card-content">
+              <h3>Hilo cebollero y papero</h3>
+              <ul class="product-specs">
+                <li>Material: Polietileno de alta tenacidad</li>
+                <li>Peso: Bobinas de 400 g aprox.</li>
+                <li>Presentación: Pack cerrado de 24 bobinas</li>
+              </ul>
+              <a
+                class="stock"
+                href="https://wa.me/5491166468829?text=Hola%2C%20quiero%20cotizar%20Hilo%20cebollero%20y%20papero%20por%20cantidad."
+                target="_blank"
+                rel="noopener"
+              >
+                Cotizar por Cantidad
+              </a>
+            </div>
+          </article>
+
+          <!-- FILM STRETCH MANUAL -->
+          <article class="product-card">
+            <img src="film-manual-alternativa.jpg" alt="Film stretch manual transparente para pallets, cajas y embalaje" loading="lazy">
+            <div class="product-card-content">
+              <h3>Film stretch manual</h3>
+              <ul class="product-specs">
+                <li>Uso: Embalaje manual, pallets y protección de cargas</li>
+                <li>Ancho
